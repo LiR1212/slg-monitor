@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:54:36.643Z",
+  "generatedAt": "2026-12-06T08:40:51.477Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-25-warline-sniper-squad-4-9-star-pw",
-      "name": "25 Warline: Sniper Squad 4.9 star",
+      "id": "hot50-27-warline-sniper-squad-4-9-star-pw",
+      "name": "27 Warline: Sniper Squad 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -170,16 +170,16 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-don-t-die-auto-battler-rpg-pw",
-      "name": "Don't Die: Auto Battler RPG 角色扮演",
+      "id": "hot50-cooking-joy-4-8-star-pw",
+      "name": "Cooking Joy 模拟 4.8 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 22,
       "listType": "hot50"
     },
     {
-      "id": "hot50-don-t-die-auto-battler-rpg-pw",
-      "name": "播放《Don't Die: Auto Battler RPG》",
+      "id": "hot50-cooking-joy-pw",
+      "name": "Cooking Joy",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 23,
@@ -187,23 +187,23 @@
     },
     {
       "id": "hot50-don-t-die-auto-battler-rpg-pw",
-      "name": "Don't Die: Auto Battler RPG",
+      "name": "Don't Die: Auto Battler RPG 角色扮演",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 24,
       "listType": "hot50"
     },
     {
-      "id": "hot50-cooking-joy-4-8-star-pw",
-      "name": "Cooking Joy 模拟 4.8 star",
+      "id": "hot50-don-t-die-auto-battler-rpg-pw",
+      "name": "播放《Don't Die: Auto Battler RPG》",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 25,
       "listType": "hot50"
     },
     {
-      "id": "hot50-cooking-joy-pw",
-      "name": "Cooking Joy",
+      "id": "hot50-don-t-die-auto-battler-rpg-pw",
+      "name": "Don't Die: Auto Battler RPG",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 26,
@@ -242,8 +242,8 @@
       "listType": "hot50"
     },
     {
-      "id": "newLaunch-top-lords-34-pw",
-      "name": "Top Lords 下载次数 34",
+      "id": "newLaunch-top-lords-35-pw",
+      "name": "Top Lords 下载次数 35",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
       "rank": 1,
