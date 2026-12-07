@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:40:51.477Z",
+  "generatedAt": "2026-12-07T09:39:39.850Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,35 +122,11 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-27-warline-sniper-squad-4-9-star-pw",
-      "name": "27 Warline: Sniper Squad 4.9 star",
+      "id": "hot50-22-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "22 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-warline-sniper-squad-4-9-star-pw",
-      "name": "Warline: Sniper Squad 4.9 star",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 17,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-warline-sniper-squad-pw",
-      "name": "Warline: Sniper Squad",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 18,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-28-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "28 Tank Busters: Cannon Battle 动作 4.4 star",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 19,
       "listType": "hot50"
     },
     {
@@ -158,12 +134,36 @@
       "name": "Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 20,
+      "rank": 17,
       "listType": "hot50"
     },
     {
       "id": "hot50-tank-busters-cannon-battle-pw",
       "name": "Tank Busters: Cannon Battle",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 18,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-32-warline-sniper-squad-4-9-star-pw",
+      "name": "32 Warline: Sniper Squad 4.9 star",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 19,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-warline-sniper-squad-4-9-star-pw",
+      "name": "Warline: Sniper Squad 4.9 star",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 20,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-warline-sniper-squad-pw",
+      "name": "Warline: Sniper Squad",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 21,
@@ -242,8 +242,8 @@
       "listType": "hot50"
     },
     {
-      "id": "newLaunch-top-lords-35-pw",
-      "name": "Top Lords 下载次数 35",
+      "id": "newLaunch-top-lords-38-pw",
+      "name": "Top Lords 下载次数 38",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
       "rank": 1,
