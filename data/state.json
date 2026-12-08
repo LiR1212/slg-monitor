@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:39:39.920Z",
+  "generatedAt": "2026-12-08T11:46:28.037Z",
   "timezone": "Asia/Shanghai",
   "latestDate": "2026-07-01",
   "games": [
@@ -3590,7 +3590,7 @@
   "reports": {
     "weekly": {
       "title": "周报",
-      "generatedAt": "2026-12-07T09:39:39.920Z",
+      "generatedAt": "2026-12-08T11:46:28.037Z",
       "range": {
         "start": "2026-11-30",
         "end": "2026-12-06",
@@ -3606,7 +3606,7 @@
     },
     "monthly": {
       "title": "月报",
-      "generatedAt": "2026-12-07T09:39:39.920Z",
+      "generatedAt": "2026-12-08T11:46:28.037Z",
       "range": {
         "start": "2026-11-01",
         "end": "2026-11-30",
@@ -3660,7 +3660,7 @@
       "source": "Google Play games",
       "url": "https://play.google.com/store/games?device=phone",
       "ok": true,
-      "extracted": 8
+      "extracted": 7
     },
     {
       "source": "APKCombo strategy",
@@ -3671,7 +3671,7 @@
     {
       "source": "remote-summary",
       "ok": true,
-      "hot": 1,
+      "hot": 0,
       "newLaunch": 0
     }
   ],
