@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:46:28.037Z",
+  "generatedAt": "2026-12-09T12:32:05.442Z",
   "entries": [
     {
       "source": "AppMagic",
@@ -33,7 +33,7 @@
     {
       "source": "APKCombo strategy playwright",
       "ok": true,
-      "extracted": 3
+      "extracted": 5
     },
     {
       "source": "Google Play games",

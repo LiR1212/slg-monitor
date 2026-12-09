@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:46:27.970Z",
+  "generatedAt": "2026-12-09T12:32:05.228Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-21-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "21 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-22-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "22 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -146,8 +146,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-41-warline-sniper-squad-4-9-star-pw",
-      "name": "41 Warline: Sniper Squad 4.9 star",
+      "id": "hot50-42-warline-sniper-squad-4-9-star-pw",
+      "name": "42 Warline: Sniper Squad 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 19,
@@ -226,8 +226,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-9-kings-4-6-star-pw",
-      "name": "9 Kings 4.6 star",
+      "id": "hot50-9-kings-4-5-star-pw",
+      "name": "9 Kings 4.5 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 29,
@@ -242,8 +242,8 @@
       "listType": "hot50"
     },
     {
-      "id": "newLaunch-top-lords-41-pw",
-      "name": "Top Lords 下载次数 41",
+      "id": "newLaunch-top-lords-44-pw",
+      "name": "Top Lords 下载次数 44",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
       "rank": 1,
@@ -258,11 +258,27 @@
       "listType": "newLaunch"
     },
     {
+      "id": "newLaunch-clash-of-clans-267-pw",
+      "name": "Clash of Clans 下载次数 267",
+      "source": "APKCombo strategy playwright",
+      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
+      "rank": 3,
+      "listType": "newLaunch"
+    },
+    {
+      "id": "newLaunch-clash-of-clans-pw",
+      "name": "Clash of Clans",
+      "source": "APKCombo strategy playwright",
+      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
+      "rank": 4,
+      "listType": "newLaunch"
+    },
+    {
       "id": "newLaunch-top-lords-game-spark-pte-ltd-pw",
       "name": "Top Lords GAME SPARK PTE. LTD. ·",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 3,
+      "rank": 5,
       "listType": "newLaunch"
     }
   ],
@@ -275,7 +291,7 @@
     {
       "source": "APKCombo strategy playwright",
       "ok": true,
-      "extracted": 3
+      "extracted": 5
     }
   ]
 }
