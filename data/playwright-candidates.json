@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:14:35.487Z",
+  "generatedAt": "2026-12-12T15:30:01.740Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-27-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "27 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-30-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "30 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -242,8 +242,8 @@
       "listType": "hot50"
     },
     {
-      "id": "newLaunch-clash-of-clans-424-pw",
-      "name": "Clash of Clans 下载次数 424",
+      "id": "newLaunch-clash-of-clans-481-pw",
+      "name": "Clash of Clans 下载次数 481",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
       "rank": 1,
@@ -258,8 +258,8 @@
       "listType": "newLaunch"
     },
     {
-      "id": "newLaunch-top-lords-54-pw",
-      "name": "Top Lords 下载次数 54",
+      "id": "newLaunch-top-lords-57-pw",
+      "name": "Top Lords 下载次数 57",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
       "rank": 3,
