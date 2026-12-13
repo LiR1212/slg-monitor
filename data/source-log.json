@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:30:01.809Z",
+  "generatedAt": "2026-12-13T14:18:11.471Z",
   "entries": [
     {
       "source": "AppMagic",
@@ -33,7 +33,7 @@
     {
       "source": "APKCombo strategy playwright",
       "ok": true,
-      "extracted": 5
+      "extracted": 0
     },
     {
       "source": "Google Play games",
@@ -45,7 +45,7 @@
       "source": "APKCombo strategy",
       "url": "https://apkcombo.com/zh/game/strategy/",
       "ok": false,
-      "message": "HTTP 404"
+      "message": "HTTP 403"
     },
     {
       "source": "remote-summary",

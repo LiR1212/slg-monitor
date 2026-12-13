@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:30:01.740Z",
+  "generatedAt": "2026-12-13T14:18:11.399Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-30-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "30 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-33-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "33 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -146,8 +146,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-44-warline-sniper-squad-4-9-star-pw",
-      "name": "44 Warline: Sniper Squad 4.9 star",
+      "id": "hot50-41-warline-sniper-squad-4-9-star-pw",
+      "name": "41 Warline: Sniper Squad 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 19,
@@ -226,8 +226,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-warhammer-survivors-3-5-star-us-7-99-pw",
-      "name": "Warhammer Survivors 街机 3.5 star US$7.99",
+      "id": "hot50-warhammer-survivors-3-6-star-us-7-99-pw",
+      "name": "Warhammer Survivors 街机 3.6 star US$7.99",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 29,
@@ -240,46 +240,6 @@
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 30,
       "listType": "hot50"
-    },
-    {
-      "id": "newLaunch-clash-of-clans-481-pw",
-      "name": "Clash of Clans 下载次数 481",
-      "source": "APKCombo strategy playwright",
-      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 1,
-      "listType": "newLaunch"
-    },
-    {
-      "id": "newLaunch-clash-of-clans-pw",
-      "name": "Clash of Clans",
-      "source": "APKCombo strategy playwright",
-      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 2,
-      "listType": "newLaunch"
-    },
-    {
-      "id": "newLaunch-top-lords-57-pw",
-      "name": "Top Lords 下载次数 57",
-      "source": "APKCombo strategy playwright",
-      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 3,
-      "listType": "newLaunch"
-    },
-    {
-      "id": "newLaunch-top-lords-pw",
-      "name": "Top Lords",
-      "source": "APKCombo strategy playwright",
-      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 4,
-      "listType": "newLaunch"
-    },
-    {
-      "id": "newLaunch-clash-of-clans-supercell-pw",
-      "name": "Clash of Clans Supercell ·",
-      "source": "APKCombo strategy playwright",
-      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 5,
-      "listType": "newLaunch"
     }
   ],
   "logs": [
@@ -291,7 +251,7 @@
     {
       "source": "APKCombo strategy playwright",
       "ok": true,
-      "extracted": 5
+      "extracted": 0
     }
   ]
 }
