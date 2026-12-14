@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:18:11.399Z",
+  "generatedAt": "2026-12-14T15:27:08.474Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -50,8 +50,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-star-wars-kotor-ii-4-3-star-us-14-99us-6-0-pw",
-      "name": "STAR WARS™: KOTOR II 4.3 star US$14.99US$6.00",
+      "id": "hot50-star-wars-kotor-ii-4-2-star-us-14-99us-6-0-pw",
+      "name": "STAR WARS™: KOTOR II 4.2 star US$14.99US$6.00",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 7,
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-33-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "33 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-35-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "35 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -146,8 +146,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-41-warline-sniper-squad-4-9-star-pw",
-      "name": "41 Warline: Sniper Squad 4.9 star",
+      "id": "hot50-36-warline-sniper-squad-4-9-star-pw",
+      "name": "36 Warline: Sniper Squad 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 19,
@@ -170,8 +170,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-cooking-joy-4-9-star-pw",
-      "name": "Cooking Joy 模拟 4.9 star",
+      "id": "hot50-cooking-joy-4-8-star-pw",
+      "name": "Cooking Joy 模拟 4.8 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 22,
