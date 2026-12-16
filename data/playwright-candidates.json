@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:08:19.968Z",
+  "generatedAt": "2026-12-16T12:11:35.215Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-35-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "35 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-34-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "34 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -226,16 +226,16 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-clash-royale-supercell-10-pw",
-      "name": "Clash Royale Supercell • 所有年满 10 周岁的用户 应用内购商品",
+      "id": "hot50-warhammer-survivors-3-7-star-us-7-99-pw",
+      "name": "Warhammer Survivors 街机 3.7 star US$7.99",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 29,
       "listType": "hot50"
     },
     {
-      "id": "hot50-clash-royale-supercell-10-pw",
-      "name": "Clash Royale Supercell • 所有年满 10 周岁的用户",
+      "id": "hot50-warhammer-survivors-pw",
+      "name": "播放《Warhammer Survivors》",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 30,
