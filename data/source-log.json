@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:11:35.288Z",
+  "generatedAt": "2026-12-17T07:00:23.210Z",
   "entries": [
     {
       "source": "AppMagic",
@@ -39,7 +39,7 @@
       "source": "Google Play games",
       "url": "https://play.google.com/store/games?device=phone",
       "ok": true,
-      "extracted": 10
+      "extracted": 12
     },
     {
       "source": "APKCombo strategy",

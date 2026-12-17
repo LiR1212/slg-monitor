@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:11:35.215Z",
+  "generatedAt": "2026-12-17T07:00:23.137Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-34-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "34 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-36-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "36 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -146,8 +146,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-38-warline-sniper-squad-4-9-star-pw",
-      "name": "38 Warline: Sniper Squad 4.9 star",
+      "id": "hot50-42-warline-sniper-squad-4-9-star-pw",
+      "name": "42 Warline: Sniper Squad 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 19,
@@ -226,16 +226,16 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-warhammer-survivors-3-7-star-us-7-99-pw",
-      "name": "Warhammer Survivors 街机 3.7 star US$7.99",
+      "id": "hot50-idle-survival-civilization-4-5-star-pw",
+      "name": "Idle Survival: Civilization 模拟 4.5 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 29,
       "listType": "hot50"
     },
     {
-      "id": "hot50-warhammer-survivors-pw",
-      "name": "播放《Warhammer Survivors》",
+      "id": "hot50-idle-survival-civilization-pw",
+      "name": "Idle Survival: Civilization",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 30,
