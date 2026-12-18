@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:00:23.137Z",
+  "generatedAt": "2026-12-18T06:24:26.212Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-36-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "36 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-37-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "37 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -146,8 +146,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-42-warline-sniper-squad-4-9-star-pw",
-      "name": "42 Warline: Sniper Squad 4.9 star",
+      "id": "hot50-40-warline-sniper-squad-4-9-star-pw",
+      "name": "40 Warline: Sniper Squad 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 19,
@@ -170,8 +170,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-cooking-joy-4-7-star-pw",
-      "name": "Cooking Joy 模拟 4.7 star",
+      "id": "hot50-cooking-joy-4-6-star-pw",
+      "name": "Cooking Joy 模拟 4.6 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 22,
@@ -210,32 +210,32 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-cottage-haven-merge-restore-pw",
-      "name": "Cottage Haven: Merge & Restore 休闲",
+      "id": "hot50-idle-survival-civilization-4-6-star-pw",
+      "name": "Idle Survival: Civilization 模拟 4.6 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 27,
       "listType": "hot50"
     },
     {
-      "id": "hot50-cottage-haven-merge-restore-pw",
-      "name": "Cottage Haven: Merge & Restore",
+      "id": "hot50-idle-survival-civilization-pw",
+      "name": "Idle Survival: Civilization",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 28,
       "listType": "hot50"
     },
     {
-      "id": "hot50-idle-survival-civilization-4-5-star-pw",
-      "name": "Idle Survival: Civilization 模拟 4.5 star",
+      "id": "hot50-cottage-haven-merge-restore-pw",
+      "name": "Cottage Haven: Merge & Restore 休闲",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 29,
       "listType": "hot50"
     },
     {
-      "id": "hot50-idle-survival-civilization-pw",
-      "name": "Idle Survival: Civilization",
+      "id": "hot50-cottage-haven-merge-restore-pw",
+      "name": "Cottage Haven: Merge & Restore",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 30,
