@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:01:28.898Z",
+  "generatedAt": "2026-12-20T06:00:09.722Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -50,8 +50,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-star-wars-kotor-ii-4-3-star-us-14-99us-6-0-pw",
-      "name": "STAR WARS™: KOTOR II 4.3 star US$14.99US$6.00",
+      "id": "hot50-star-wars-kotor-ii-4-2-star-us-14-99us-6-0-pw",
+      "name": "STAR WARS™: KOTOR II 4.2 star US$14.99US$6.00",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 7,
@@ -122,16 +122,16 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-11-light-wars-ar-laser-tag-party-3-7-star-pw",
-      "name": "11 Light Wars AR: Laser Tag Party 动作 3.7 star",
+      "id": "hot50-5-light-wars-ar-laser-tag-party-4-0-star-pw",
+      "name": "5 Light Wars AR: Laser Tag Party 动作 4.0 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
       "listType": "hot50"
     },
     {
-      "id": "hot50-light-wars-ar-laser-tag-party-3-7-star-pw",
-      "name": "Light Wars AR: Laser Tag Party 动作 3.7 star",
+      "id": "hot50-light-wars-ar-laser-tag-party-4-0-star-pw",
+      "name": "Light Wars AR: Laser Tag Party 动作 4.0 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 17,
@@ -146,8 +146,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-37-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "37 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-43-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "43 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 19,
@@ -170,35 +170,11 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-45-parking-loop-4-6-star-pw",
-      "name": "45 Parking Loop 益智 4.6 star",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 22,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-parking-loop-4-6-star-pw",
-      "name": "Parking Loop 益智 4.6 star",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 23,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-parking-loop-pw",
-      "name": "Parking Loop",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 24,
-      "listType": "hot50"
-    },
-    {
       "id": "hot50-cooking-joy-4-7-star-pw",
       "name": "Cooking Joy 模拟 4.7 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 25,
+      "rank": 22,
       "listType": "hot50"
     },
     {
@@ -206,7 +182,7 @@
       "name": "Cooking Joy",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 26,
+      "rank": 23,
       "listType": "hot50"
     },
     {
@@ -214,7 +190,7 @@
       "name": "Don't Die: Auto Battler RPG 角色扮演",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 27,
+      "rank": 24,
       "listType": "hot50"
     },
     {
@@ -222,7 +198,7 @@
       "name": "播放《Don't Die: Auto Battler RPG》",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 28,
+      "rank": 25,
       "listType": "hot50"
     },
     {
@@ -230,12 +206,36 @@
       "name": "Don't Die: Auto Battler RPG",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 29,
+      "rank": 26,
       "listType": "hot50"
     },
     {
       "id": "hot50-idle-survival-civilization-4-6-star-pw",
       "name": "Idle Survival: Civilization 模拟 4.6 star",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 27,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-idle-survival-civilization-pw",
+      "name": "Idle Survival: Civilization",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 28,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-cottage-haven-merge-restore-pw",
+      "name": "Cottage Haven: Merge & Restore 休闲",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 29,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-cottage-haven-merge-restore-pw",
+      "name": "Cottage Haven: Merge & Restore",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 30,
