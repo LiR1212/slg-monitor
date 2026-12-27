@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:06:07.985Z",
+  "generatedAt": "2026-12-27T06:58:18.887Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -98,35 +98,11 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-38-light-wars-ar-laser-tag-party-4-2-star-pw",
-      "name": "38 Light Wars AR: Laser Tag Party 动作 4.2 star",
+      "id": "hot50-34-snake-clash-4-6-star-pw",
+      "name": "34 蛇冲突 (Snake Clash) 街机 4.6 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 13,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-light-wars-ar-laser-tag-party-4-2-star-pw",
-      "name": "Light Wars AR: Laser Tag Party 动作 4.2 star",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 14,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-light-wars-ar-laser-tag-party-pw",
-      "name": "Light Wars AR: Laser Tag Party",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 15,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-44-snake-clash-4-6-star-pw",
-      "name": "44 蛇冲突 (Snake Clash) 街机 4.6 star",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 16,
       "listType": "hot50"
     },
     {
@@ -134,12 +110,36 @@
       "name": "蛇冲突 (Snake Clash) 街机 4.6 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 17,
+      "rank": 14,
       "listType": "hot50"
     },
     {
       "id": "hot50-snake-clash-pw",
       "name": "蛇冲突 (Snake Clash)",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 15,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-45-roadside-empire-idle-tycoon-4-4-star-pw",
+      "name": "45 Roadside Empire: Idle Tycoon 模拟 4.4 star",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 16,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-roadside-empire-idle-tycoon-4-4-star-pw",
+      "name": "Roadside Empire: Idle Tycoon 模拟 4.4 star",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 17,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-roadside-empire-idle-tycoon-pw",
+      "name": "Roadside Empire: Idle Tycoon",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 18,
