@@ -1,12 +1,12 @@
 {
   "title": "周报",
-  "generatedAt": "2026-12-27T06:58:18.960Z",
+  "generatedAt": "2026-12-28T07:54:50.895Z",
   "range": {
-    "start": "2026-12-14",
-    "end": "2026-12-20",
-    "endExclusive": "2026-12-21"
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "endExclusive": "2026-12-28"
   },
-  "triggerDate": "2026-12-21",
+  "triggerDate": "2026-12-28",
   "versionCount": 0,
   "activityCount": 0,
   "creativeCount": 0,
