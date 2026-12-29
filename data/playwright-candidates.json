@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:54:50.825Z",
+  "generatedAt": "2026-12-29T08:00:00.130Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -98,8 +98,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-25-roadside-empire-idle-tycoon-4-4-star-pw",
-      "name": "25 Roadside Empire: Idle Tycoon 模拟 4.4 star",
+      "id": "hot50-23-roadside-empire-idle-tycoon-4-4-star-pw",
+      "name": "23 Roadside Empire: Idle Tycoon 模拟 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 13,
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-30-snake-clash-4-6-star-pw",
-      "name": "30 蛇冲突 (Snake Clash) 街机 4.6 star",
+      "id": "hot50-33-snake-clash-4-6-star-pw",
+      "name": "33 蛇冲突 (Snake Clash) 街机 4.6 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -162,35 +162,11 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-don-t-die-auto-battler-rpg-pw",
-      "name": "Don't Die: Auto Battler RPG 角色扮演",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 21,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-don-t-die-auto-battler-rpg-pw",
-      "name": "播放《Don't Die: Auto Battler RPG》",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 22,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-don-t-die-auto-battler-rpg-pw",
-      "name": "Don't Die: Auto Battler RPG",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 23,
-      "listType": "hot50"
-    },
-    {
       "id": "hot50-cottage-haven-merge-restore-pw",
       "name": "Cottage Haven: Merge & Restore 休闲",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 24,
+      "rank": 21,
       "listType": "hot50"
     },
     {
@@ -198,7 +174,7 @@
       "name": "Cottage Haven: Merge & Restore",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 25,
+      "rank": 22,
       "listType": "hot50"
     },
     {
@@ -206,12 +182,36 @@
       "name": "Idle Survival: Civilization 模拟 4.5 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 26,
+      "rank": 23,
       "listType": "hot50"
     },
     {
       "id": "hot50-idle-survival-civilization-pw",
       "name": "Idle Survival: Civilization",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 24,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-don-t-die-auto-battler-rpg-pw",
+      "name": "Don't Die: Auto Battler RPG 角色扮演",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 25,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-don-t-die-auto-battler-rpg-pw",
+      "name": "播放《Don't Die: Auto Battler RPG》",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 26,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-don-t-die-auto-battler-rpg-pw",
+      "name": "Don't Die: Auto Battler RPG",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 27,
