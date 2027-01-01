@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:49:16.157Z",
+  "generatedAt": "2027-01-01T07:59:34.607Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -98,35 +98,11 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-33-snake-clash-4-6-star-pw",
-      "name": "33 蛇冲突 (Snake Clash) 街机 4.6 star",
+      "id": "hot50-27-royal-kingdom-4-9-star-pw",
+      "name": "27 Royal Kingdom 益智 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 13,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-snake-clash-4-6-star-pw",
-      "name": "蛇冲突 (Snake Clash) 街机 4.6 star",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 14,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-snake-clash-pw",
-      "name": "蛇冲突 (Snake Clash)",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 15,
-      "listType": "hot50"
-    },
-    {
-      "id": "hot50-38-royal-kingdom-4-9-star-pw",
-      "name": "38 Royal Kingdom 益智 4.9 star",
-      "source": "Google Play games playwright",
-      "sourceUrl": "https://play.google.com/store/games?device=phone",
-      "rank": 16,
       "listType": "hot50"
     },
     {
@@ -134,12 +110,36 @@
       "name": "Royal Kingdom 益智 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 14,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-31-snake-clash-4-6-star-pw",
+      "name": "31 蛇冲突 (Snake Clash) 街机 4.6 star",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 15,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-snake-clash-4-6-star-pw",
+      "name": "蛇冲突 (Snake Clash) 街机 4.6 star",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
+      "rank": 16,
+      "listType": "hot50"
+    },
+    {
+      "id": "hot50-snake-clash-pw",
+      "name": "蛇冲突 (Snake Clash)",
+      "source": "Google Play games playwright",
+      "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 17,
       "listType": "hot50"
     },
     {
-      "id": "hot50-cooking-joy-4-6-star-pw",
-      "name": "Cooking Joy 模拟 4.6 star",
+      "id": "hot50-cooking-joy-4-7-star-pw",
+      "name": "Cooking Joy 模拟 4.7 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 18,
